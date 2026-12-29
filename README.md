@@ -1,3 +1,5 @@
+<p align="center"><img src="banner_siwar_hd.png" alt="Siwar Melliti banner" width="100%"></p>
+
 # Siwar Melliti
 
 **Cloud & DevOps Engineering Student | Full-Stack Development**
