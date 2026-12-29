@@ -1,4 +1,4 @@
-<p align="center"><img src="banner_siwar_hd.png" alt="Siwar Melliti banner" width="100%"></p>
+<p align="center"><img src="banner_siwar.png" alt="Siwar Melliti banner" width="100%"></p>
 
 # Siwar Melliti
 
