@@ -2,7 +2,7 @@
 
 # Siwar Melliti
 
-**Final-Year Cloud & Infrastructure Engineering Student | Research Master’s Graduate in Computer Science**
+**Final-Year Cloud & Infrastructure Engineering Student**
 
 Final-year engineering student in **IT Architecture & Cloud Computing at ESPRIT**, holding a Research Master's degree in Computer Science. Interested in building web applications, automating infrastructure, and exploring cloud-native technologies.
 
